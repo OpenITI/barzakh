@@ -1,0 +1,10 @@
+00#VERS#URI######: XXXXShuhra.Title.Version (autoupdated)
+00#VERS#LENGTH###: length in words (autoupdated)
+00#VERS#CLENGTH##: length in characterss (autoupdated)
+80#VERS#BASED####: permalink, permalink, permalink
+80#VERS#COLLATED#: permalink, permalink, permalink
+80#VERS#LINKS####: all@id, vol1@id, vol2@id, vol3@id, volX@id
+90#VERS#ANNOTATOR: the name of the annotator (latin characters; please use consistently)
+90#VERS#COMMENT##: OCR'd using Claude Opus 5.5 Medium.
+90#VERS#DATE#####: 2026-12-10
+90#VERS#ISSUES###: UNCORRECTED_OCR
